@@ -46,7 +46,7 @@ def demo_failing_transfer(a_from, a_to, amount_cents):
             # simulate an error before credit (e.g., network / app bug)
             raise RuntimeError("Simulated crash before credit")
             # never reached:
-            repo.credit(a_to, amount_cents)
+            # repo.credit(a_to, amount_cents)
     except Exception as e:
         print("  Caught exception:", e)
     # after roll back, fresh session shows original balances unchanged
